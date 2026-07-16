@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and runtime state
+.env
+.env.*
+!.env.example
+step_values.json
+*.log
+*.tmp
+
+# EEG recordings and debug exports
+*.csv
+*.dat
+*.mat
+*.npy
+*.npz
+
+# Vendor software and native binaries
+vendor/
+*.dll
+*.exe
+*.lib
+*.exp
+*.rar
+*.zip
+
+# Generated output
+output/
+tmp/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~

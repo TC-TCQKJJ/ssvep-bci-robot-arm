@@ -1,0 +1,12 @@
+{
+    "mode": "joint",
+    "joint_steps": [50, 50, 50, 50, 50, 50],
+    "linear_steps": [50, 50, 50, 50],
+    "last_detected_freq": null,
+    "last_detected_time": 0.0,
+    "frequency_profile": "balanced",
+    "adaptation_completed": false,
+    "adaptation_detected_freq": null,
+    "adaptation_detected_time": 0.0,
+    "fullscreen": false
+}
